@@ -20,7 +20,7 @@ export async function GET(_req, { params }) {
   // Turn SBA, 0Q5 or an IATA code into the code the weather service knows (KSBA, 0Q5).
   const known = resolve(id);
   const base = known ? toAirport(known) : null;
-  const codes = [...new Set([base && base.id, id, id.length === 3 ? 'K' + id : null].filter(Boolean))];
+  const codes = [...new Set([base && base.id, base && base.faa, id, id.length === 3 ? 'K' + id : null].filter(Boolean))];
   try {
     let a = null;
     for (const c of codes) {
