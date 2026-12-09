@@ -26,9 +26,9 @@ All of it is labelled "for reference only, not for flight planning". No API keys
 ## Deploy on Vercel
 
 1. Sign in at [vercel.com](https://vercel.com) with your GitHub account.
-2. Click **Add New… → Project**, find the `waka-air` repository and click **Import**.
+2. Click **Add New… → Project**, find the `wakaair` repository and click **Import**.
 3. Leave every setting as it is (Vercel detects Next.js) and click **Deploy**.
-4. After about a minute you get a link like `waka-air.vercel.app`. Every change pushed to `main` redeploys on its own.
+4. After about a minute you get a link like `wakaair.vercel.app` (if that name is taken, Vercel adds a suffix; you can set the name under Project Settings → Domains). Every change pushed to `main` redeploys on its own.
 
 ## Run it locally
 
