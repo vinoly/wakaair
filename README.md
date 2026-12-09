@@ -20,6 +20,7 @@ These run on the server (Vercel functions) and are cached, so the browser never 
 | `/api/weather?ids=KSQL,KPAO` | aviationweather.gov METAR and TAF | 5 min |
 | `/api/airport/KSQL` | FAA airport data via aviationweather.gov | 1 day |
 | `/api/tfr?state=CA` | FAA TFR list (tfr.faa.gov) | 10 min |
+| `/api/airports?q=santa barbara` | US airport index from OurAirports, rebuilt on every deploy | 1 day |
 
 All of it is labelled "for reference only, not for flight planning". No API keys are needed.
 
